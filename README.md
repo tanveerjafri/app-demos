@@ -1,2 +1,3 @@
-# app-demos
-Etsy Apps demos link
+# App demos
+
+Demo versions only. All rights reserved.
